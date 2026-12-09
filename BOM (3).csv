@@ -1,0 +1,37 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Use
+DFRobot FireBeetle 2 ESP32-S3 (N16R8),Part,2,28.64,57.28,https://robu.in/product/dfrobot-firebeetle-2-board-esp32-s3-n16r8-aiot-microcontroller-with-camera-wi-fi-bluetooth-on-board,Robu,Grant,,Main brain of each robot
+"3.5in SPI TFT LCD ILI9488 (320x480, SD slot)",Part,2,16.78,33.56,https://amzn.in/d/00wFW3tP,Amazon,Grant,,Robot face display
+LiPo battery 3.7V 2500mAh (103450),Part,2,2.87,5.74,https://quartzcomponents.com/products/3-7v-2500mah-li-po-rechargeable-battery-103450,Quartz,Grant,,Powers each robot
+MAX98357A amplifier + INMP441 mic kit,Part,2,5.24,10.48,https://www.amazon.in/dp/B0GT4N822M,Amazon,Grant,,Speaker output and voice input
+Speaker 40mm 4 ohm 3W (pack of 2),Part,1,2.40,2.40,https://www.amazon.in/dp/B0HNJZHNFG,Amazon,Grant,,Plays sound and voice
+MPU-6050 motion sensor (IMU),Part,2,1.61,3.22,https://robocraze.com/products/mpu-6050-triple-axis-accelerometer-gyroscope-module,Robocraze,Grant,,"Detects tilt, shake and movement"
+TTP223 touch sensor module,Part,7,0.16,1.12,https://robocraze.com/products/ttp223-touch-switch-module,Robocraze,Grant,,Touch/pet sensing on the robot
+Slide switch 3-pin SPDT,Part,3,0.17,0.51,https://robocraze.com/products/slide-switch-3-pin-2-way-spdt,Robocraze,Grant,,Power on/off switch
+JST 2mm 2-pin battery connector cable (pack of 10),Part,1,0.58,0.58,https://robocraze.com/products/2-mm-pitch-jst-cable-with-connector-pack-of-10,Robocraze,Grant,,Connects battery to board
+Jumper wires female-to-female (set of 40),Part,2,0.53,1.06,https://quartzcomponents.com/products/male-to-female-connecting-wires-jumper-wires-set-of-40,Quartz,Grant,,Prototyping connections
+Jumper wires male-to-male (set of 40),Part,1,0.47,0.47,https://quartzcomponents.com/products/male-to-male-connecting-wires-jumper-wires-set-of-40,Quartz,Grant,,Prototyping connections
+Jumper wires male-to-female (set of 40),Part,1,0.54,0.54,https://quartzcomponents.com/products/male-to-female-connecting-wires-jumper-wires-set-of-40,Quartz,Grant,,Prototyping connections
+"Silicone wire 22AWG red, 1 m",Part,1,0.31,0.31,https://quartzcomponents.com/products/22awg-silicone-wire-red-1-meter-high-quality-ultra-flexible-wires,Quartz,Grant,,Power wiring (positive)
+"Silicone wire 22AWG black, 1 m",Part,1,0.26,0.26,https://quartzcomponents.com/products/22awg-silicone-wire-black-1-meter-high-quality-ultra-flexible,Quartz,Grant,,Power wiring (ground)
+"Heat-shrink sleeve 2mm black, 1 m",Part,1,0.07,0.07,https://quartzcomponents.com/products/heat-shrink-tube-3-mm-diameter-black-1-meter,Quartz,Grant,,Insulating soldered joints
+Soldering iron 60W (analog temp control),Part,1,5.45,5.45,https://quartzcomponents.com/products/analog-soldering-iron-60w,Quartz,Grant,,Soldering components
+"Flux core solder wire 18SWG, 50g",Part,1,1.78,1.78,https://quartzcomponents.com/products/flux-core-solder-wire-18swg-50gms,Quartz,Grant,,Solder for joints
+Wire stripper,Part,1,0.41,0.41,https://quartzcomponents.com/products/wire-stripper-cutter,Quartz,Grant,,Stripping wire ends
+Precision screwdriver set 24-in-1,Part,1,0.92,0.92,https://quartzcomponents.com/products/24-in-1-precision-screwdriver-tool-set-kit-24-pcs-set,Quartz,Grant,,Assembling the robot case
+Type-C USB cable (Raspberry Pi type),Part,2,0.81,1.62,https://quartzcomponents.com/products/type-c-usb-cable-for-raspberry-pi,Quartz,Grant,,Programming and charging the boards
+USB hub 8-in-1 (USB-A + USB-C),Part,1,6.50,6.50,https://www.amazon.in/dp/B0H7MKDG6H,Amazon,Grant,,Connecting multiple devices to the laptop/phone
+Wireless charging transmitter + receiver kit (5V 2A),Part,2,9.44,18.88,https://amzn.in/d/039JQJKS,Amazon,Grant,,Wireless charging for the robots
+"Power-bank module 18650 5V 2.4A, dual USB, display",Part,1,1.65,1.65,https://quartzcomponents.com/products/18650-5v-2-4a-lithium-battery-dual-usb-output-with-digital-display-charging-module,Quartz,Grant,,Charging/power module
+Li-Po battery 3.7V 10000mAh,Part,1,4.46,4.46,https://quartzcomponents.com/products/3-7v-10000mah-li-po-rechargeable-battery,Quartz,Grant,,Large battery for the charging dock
+Soldering cleaning sponge,Part,1,0.19,0.19,https://robocraze.com/products/7cmx5-5cm-soldering-cleaning-sponge-for-soldering-irons-work-stands,Robocraze,Grant,,Cleaning the soldering iron tip
+Soldering stand with LED + magnifier (helping hands),Part,1,4.88,4.88,https://quartzcomponents.com/products/mg16126-helping-hand-for-pcb-with-multifunctional-magnifier-magnifying-glass-and-soldering-iron-stand-with-led-light,Quartz,Grant,,Holding boards while soldering
+Metal desoldering pump,Part,1,0.75,0.75,https://quartzcomponents.com/products/desoldering-pump,Quartz,Grant,,Removing solder mistakes
+Desoldering braid / wick,Part,1,0.19,0.19,https://quartzcomponents.com/products/desoldering-braid-solder-remover-wick,Quartz,Grant,,Removing solder mistakes
+Precision tweezers TS10,Part,1,0.31,0.31,https://quartzcomponents.com/products/precision-tweezers-standard-ts-10,Quartz,Grant,,Handling small parts
+Hot melt glue gun 60W,Part,1,2.15,2.15,https://quartzcomponents.com/products/hot-melt-glue-gun-100w,Quartz,Grant,,Fixing parts inside the case
+Hot melt glue sticks (pack of 3),Part,1,0.41,0.41,https://quartzcomponents.com/products/hot-melt-glue-stick-pack-of-3,Quartz,Grant,,Glue for the gun
+Component storage box,Part,1,0.70,0.70,https://quartzcomponents.com/products/cubicle-component-placing-box-for-electronic-components,Quartz,Grant,,Organising small parts
+Type-C OTG adaptor,Part,1,0.41,0.41,https://quartzcomponents.com/products/type-c-otg-without-wire,Quartz,Grant,,Connecting USB devices to phone
+Robocraze shipping / fee,Shipping,1,0.51,0.51,,Robocraze,Grant,,Delivery charge
+Amazon delivery + marketplace fee,Shipping,1,0.78,0.78,,Amazon,Grant,,Delivery charge
+Total,,,,170.55,,,,,
